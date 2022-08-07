@@ -40,6 +40,8 @@ make sync-cpr-urls
 
 This command will create a file at `suppl-tables/dataset_cpr_urls_new.csv` which includes all new readable URLs. You can use this CSV file to update `tables/datasets.csv` if you are unable to figure out the URL patterns.
 
+**TODO: Step 3 and 4 can be merged in the future.**
+
 ### Step 5. Synchronize CPR results into `payload/`
 
 Use this command from [hivdb/hiv-survdb][hiv-survdb] to synchronize all CPR Excel spreadsheet into this repository:
