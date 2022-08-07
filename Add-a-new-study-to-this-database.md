@@ -7,7 +7,7 @@ Edit `tables/articles.csv`, add a new line for the study. Then edit `tables/data
 
 ### Step 2. Add FASTA sequences and isolate metadata
 
-The new FASTA file should be store as `sequences/new/{lowerCaseRefName}-seq.fas`. Each sequence should follow this naming convention: `{PseudoName}.{YYYY-MM-DD}.PtID{PtID}`.
+The new FASTA file should be save at `sequences/{lowerCaseRefName}-seq.fas` and `sequences/new/{lowerCaseRefName}-seq.fas`. The later one is necessary for the study to be added incrementally. Each sequence should follow this naming convention: `{PseudoName}.{YYYY-MM-DD}.PtID{PtID}`. The sequence headers will be displayed in CPR results - Bob like to have PseudoName first and IsolateDate second; the PtID is required by the scripts.
 
 Create a new CSV file at `tables/isolates.d/{lowerCaseRefName}-iso.csv`. You can also create the file by querying HIVDB using this command from [hivdb/hiv-survdb][hiv-survdb]:
 
